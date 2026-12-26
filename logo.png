@@ -1,0 +1,17 @@
+<div class="logo-container">
+  <img src="ts-logo.png" alt="TS Official Logo">
+</div>
+
+<style>
+.logo-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.logo-container img {
+  width: 180px;
+  height: 180px;
+  object-fit: contain;
+}
+</style>
